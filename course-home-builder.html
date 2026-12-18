@@ -145,14 +145,14 @@
     <section class="card">
       <h2><span><span class="step">2</span>Your section &amp; your name</span></h2>
       <div class="body">
-        <p class="hint">These show up as a row of chips under the course name in the header. Leave any of them blank and that chip disappears &mdash; an On-Demand section with no meeting time can skip the time field entirely.</p>
+        <p class="hint">These show up as a row of chips under the course name in the header. Leave any of them blank and that chip disappears &mdash; a Self-Guided section with no meeting time can skip the time field entirely.</p>
         <div class="row">
           <label class="f"><span>Term</span>
             <input type="text" data-path="course.term" placeholder="Fall 2026" /></label>
           <label class="f"><span>Section / period</span>
-            <input type="text" data-path="course.section" placeholder="Section 2 &middot; On-Demand" /></label>
+            <input type="text" data-path="course.section" placeholder="Section 2 &middot; Self-Guided" /></label>
         </div>
-        <label class="f"><span>Meeting time (skip if fully On-Demand)</span>
+        <label class="f"><span>Meeting time (skip if fully Self-Guided)</span>
           <input type="text" data-path="course.meetingTime" placeholder="Tue/Thu 10:00&ndash;10:50 AM ET" /></label>
         <hr style="border:none; border-top:1px solid var(--line); margin:6px 0 14px;" />
         <div class="row">
@@ -351,7 +351,7 @@
     var s = blankState();
     s.course.title = 'Algebra 1';
     s.course.term = 'Fall 2026';
-    s.course.section = 'Section 2 · On-Demand';
+    s.course.section = 'Section 2 · Self-Guided';
     s.course.meetingTime = 'Study Hall: Thursdays, 1:00–1:45 PM ET';
     s.course.teacherName = 'Ms. Rivera';
     s.course.teacherTitle = 'Course Instructor';
